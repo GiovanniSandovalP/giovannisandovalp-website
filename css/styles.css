@@ -12,6 +12,9 @@
     --github: var(--text);
     --instagram: #e1306c;
     --email: #ea4335;
+    --google: #4285f4;
+    --codigo-facilito: #18c098;
+    --big-school: #001aff;
     --radius: 10px;
     --max-width: 1100px;
 }
@@ -274,13 +277,39 @@ main section > div > p {
 .cert-card {
     flex: 1 1 auto;
     display: flex;
-    flex-direction: column;
-    justify-content: center;
-    gap: 4px;
+    align-items: center;
+    gap: 14px;
     padding: 16px;
     background: var(--surface);
     border: 1px solid var(--border);
     border-radius: var(--radius);
+}
+
+.cert-icon {
+    width: 44px;
+    height: 44px;
+    padding: 5px;
+    border-radius: 8px;
+    flex-shrink: 0;
+    object-fit: contain;
+}
+
+.cert-icon--google {
+    background: color-mix(in srgb, var(--google) 20%, transparent);
+}
+
+.cert-icon--codigo {
+    background: color-mix(in srgb, var(--codigo-facilito) 20%, transparent);
+}
+
+.cert-icon--big {
+    background: color-mix(in srgb, var(--big-school) 20%, transparent);
+}
+
+.cert-info {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
 }
 
 .cert-card h3 {
